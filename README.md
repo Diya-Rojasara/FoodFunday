@@ -1,2 +1,1 @@
-# FoodFunday
-PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap
+PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap. This is an ecommerce food ordering website.
